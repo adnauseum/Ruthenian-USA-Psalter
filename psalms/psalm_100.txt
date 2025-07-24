@@ -1,4 +1,5 @@
 Psalm 100
+
 1 Of David. A Psalm.
 I sing of merciful love and justice;
 I raise a psalm to you, O LORD.
@@ -28,4 +29,3 @@ shall not stand before my eyes.
 all the wicked in the land,
 uprooting from the city of the LORD
 all who do evil.
-

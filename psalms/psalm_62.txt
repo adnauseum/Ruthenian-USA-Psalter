@@ -1,4 +1,5 @@
 Psalm 62
+
 1 A Psalm of David when he was in the desert of Judah.
 2 O God, you are my God; at dawn I seek you;
 for you my soul is thirsting.
@@ -25,4 +26,3 @@ they shall be left as prey for the jackals.
 12 But the king shall rejoice in God;
 all that swear by him shall exult,
 for the mouth of liars shall be silenced.
-

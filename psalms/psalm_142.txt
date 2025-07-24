@@ -1,4 +1,5 @@
 Psalm 142
+
 1 A Psalm of David.
 O LORD, listen to my prayer;
 turn your ear to my appeal.
@@ -36,4 +37,3 @@ in your justice, lead my soul out of distress.
 12 In your mercy make an end of my foes;
 destroy all those who oppress my soul,
 for I am your servant.
-

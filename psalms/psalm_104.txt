@@ -1,4 +1,5 @@
 Psalm 104
+
 1 Give thanks to the LORD; proclaim his name.
 Make known his deeds among the peoples.
 2 O sing to him, sing his praise;
@@ -90,4 +91,3 @@ Of other peoples they possessed the toil,
 45 that thus they might keep his precepts,
 that thus they might observe his laws.
 Alleluia!
-

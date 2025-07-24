@@ -1,4 +1,5 @@
 Psalm 82
+
 1 A Song. A Psalm of Asaph.
 2 O God, do not be silent;
 do not be still and unmoved, O God.
@@ -37,4 +38,3 @@ Let them be disgraced; let them perish!
 19 Let them know that you alone,
 you whose name is the LORD,
 are the Most High over all the earth.
-

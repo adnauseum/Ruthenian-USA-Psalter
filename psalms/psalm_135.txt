@@ -1,4 +1,5 @@
 Psalm 135
+
 1 O give thanks to the LORD, for he is good,
 for his mercy endures forever.
 2 Give thanks to the God of gods,
@@ -51,4 +52,3 @@ for his mercy endures forever.
 for his mercy endures forever.
 26 To the God of heaven give thanks,
 for his mercy endures forever.
-

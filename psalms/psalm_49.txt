@@ -1,4 +1,5 @@
 Psalm 49
+
 1 A Psalm of Asaph.
 The God of gods, the LORD,
 has spoken and summoned the earth,
@@ -52,4 +53,3 @@ lest I seize you and none can deliver you.
 23 A sacrifice of praise gives me honor,
 and to one whose way is blameless,
 I will show the salvation of God.”
-

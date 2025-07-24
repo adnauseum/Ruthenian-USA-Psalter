@@ -1,4 +1,5 @@
 Psalm 23
+
 1 A Psalm of David.
 The LORD’S is the earth and its fullness,
 the world, and those who dwell in it.
@@ -25,4 +26,3 @@ Let him enter, the king of glory!
 10 Who is this king of glory?
 He, the LORD of hosts,
 he is the king of glory.
-

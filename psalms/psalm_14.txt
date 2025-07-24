@@ -1,4 +1,5 @@
 Psalm 14
+
 1 A Psalm of David.
 LORD, who may abide in your tent,
 and dwell on your holy mountain?
@@ -14,4 +15,3 @@ Who keeps an oath, whatever the cost,
 5 who lends no money at interest,
 and accepts no bribes against the innocent.
 Such a one shall never be shaken.
-
